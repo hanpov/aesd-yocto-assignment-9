@@ -8,7 +8,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda
 SRC_URI = "git://github.com/hanpov/aesd-assignments.git;protocol=https;branch=master"
 
 PV = "1.0+git"
-SRCREV = "478e7be27652ff98f1bb1089330780dca334ecf2"
+SRCREV = "bb011121ca19feb0c060a5a1b623a3472b523921"
 
 FILES:${PN} += "${bindir}/aesdsocket"
 FILES:${PN} += "${sysconfdir}/init.d/aesdsocket-start-stop"

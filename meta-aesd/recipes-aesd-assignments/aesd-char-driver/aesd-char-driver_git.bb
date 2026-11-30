@@ -13,7 +13,7 @@ SRC_URI = "git://github.com/hanpov/aesd-assignments.git;protocol=https;branch=ma
           "
 PV = "1.0+git"
 # Keep in step with SRCREV in aesd-assignments_git.bb
-SRCREV = "478e7be27652ff98f1bb1089330780dca334ecf2"
+SRCREV = "bb011121ca19feb0c060a5a1b623a3472b523921"
 
 EXTRA_OEMAKE += "-C ${STAGING_KERNEL_DIR} M=${S}/aesd-char-driver"
 MODULES_MODULE_SYMVERS_LOCATION = "aesd-char-driver"
